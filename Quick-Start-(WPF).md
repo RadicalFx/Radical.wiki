@@ -27,6 +27,16 @@ In order to fully support all the Radical features the Blend SDK is required (on
 * In the app.xaml.cs add a single line of code:
 
 	![image](images/quickstart.png)
+	
+	```csharp
+	public partial class App : Application
+	{
+    	public App()
+    	{
+    		var bootstrapper = new WindsorApplicationBootstrapper<Presentation.MainView>();
+    		}
+	}
+	```
 
 **Press F5 and you are up & running**: the MainView window will be shown.
 
