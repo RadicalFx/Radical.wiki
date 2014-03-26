@@ -13,8 +13,8 @@
 
 ### MVVM and UI Composition
 
-  * [[Quick Start WPF]];
-  * Quick Start (WinRT);
+  * [[Quick Start (WPF)]];
+  * [[Quick Start (WinRT)]];
 
 ### Radical Presentation: MVVM and UI Composition toolkit
 
