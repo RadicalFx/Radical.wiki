@@ -51,7 +51,7 @@
 
 *([nuget][35] package: [Radical][58])*
 
-  * [The message broker][55];
+  * [[The message broker]];
     * [POCO messages][59];
   * [Property System][60];
   * Entity and EntityCollection;
