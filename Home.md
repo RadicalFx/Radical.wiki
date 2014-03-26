@@ -5,9 +5,9 @@
 
 ### How to
 
-  * [[How to: get the view of a given view model]];
-  * [[How to: bi-directional communication between different windows/views]];
-  * [[How to: handle the busy status during async/long running operations]];
+  * [[How to: get the view of a given view model|How to get the view of a given view model]];
+  * [[How to: bi-directional communication between different windows/views|How to bi-directional communication between different windows views]];
+  * [[How to: handle the busy status during async/long running operations|How to handle the busy status during async long running operations]];
 
 ### MVVM and UI Composition
 
@@ -34,7 +34,7 @@ _(__[nuget_][35]_ package: __[Radical.Windows.Presentation_][36]_)_
       * [[Application shutdown]];
       * [[Singleton applications]];
       * [[WinRT peculiarities]];
-    * [[The “IViewResolver”]]: how to get view instances at runtime;
+    * [[The “IViewResolver”|The IViewResolver]]: how to get view instances at runtime;
       * [[Default view behaviors]];
       * [[Callback expectations]]: intercepting view lifecycle events in the view model;
       * [[Intercepting the view model before it is used]];
