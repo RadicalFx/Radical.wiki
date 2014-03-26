@@ -22,7 +22,7 @@
   * [[Inversion of Control]]:
     * [[Castle Windsor]];
     * [[Autofac]];
-    * [[Unity (v2 &amp; v3)]];
+    * [[Unity]] (v2 &amp; v3);
     * [[Puzzle Container]] (for WinRT & WP apps);
   * [[Conventions]]:
     * [[Bootstrap conventions]];
