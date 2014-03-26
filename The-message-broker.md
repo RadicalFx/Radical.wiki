@@ -17,9 +17,9 @@ The first thing we need to do is to create an instance of the broker:
 var broker = new MessageBroker( new NullDispatcher() );
 ```
 
-* *the broker itself has a dependency on the IDispatcher interface, an IDispatcher is basically a wrapper of the SynchronizationContext. We wrap it in a IDispatcher instance in order to simplify the sharing of the codebase of the broker among different technologies, such as WPF, WinRT or Silverlight.*
+>*the broker itself has a dependency on the IDispatcher interface, an IDispatcher is basically a wrapper of the SynchronizationContext. We wrap it in a IDispatcher instance in order to simplify the sharing of the codebase of the broker among different technologies, such as WPF, WinRT or Silverlight.*
 
-  *In the above sample we are using a default NullDispatcher that does nothing and is ideal in Console or web application where marshaling calls in the main thread is not mandatory. Each Radical specific implementation has its own dispatcher: WpfDispatcher, SilverlightDispatcher, etc..*
+>*In the above sample we are using a default NullDispatcher that does nothing and is ideal in Console or web application where marshaling calls in the main thread is not mandatory. Each Radical specific implementation has its own dispatcher: WpfDispatcher, SilverlightDispatcher, etc..*
 
 Once we have created the broker we can share it among all the components that need it:
 
@@ -42,9 +42,9 @@ class SampleMessage : IMessage
 }
 ```
 
-* *At the time of this writing the broker (except the WinRT implementation) requires the exchanged “messages” implements the IMessage interface to declare who is the sender of the message.*
+>*At the time of this writing the broker (except the WinRT implementation) requires the exchanged “messages” implements the IMessage interface to declare who is the sender of the message.*
 
-  *We are working to change the API and support both scenario introducing POCO messages.*
+>*We are working to change the API and support both scenario introducing POCO messages.*
 
 Now that we have 2 components, a broker and something that we want to share from one component to the other we can use it in the following manner:
 
