@@ -17,7 +17,7 @@
 
 ### Radical Presentation: MVVM and UI Composition toolkit
 
-_(__[nuget_][35]_ package: __[Radical.Windows.Presentation_][36]_)_
+*([nuget][35] package: [Radical.Windows.Presentation][36])*
 
   * [[Inversion of Control]]:
     * [[Castle Windsor]];
@@ -49,7 +49,7 @@ _(__[nuget_][35]_ package: __[Radical.Windows.Presentation_][36]_)_
 
 ### Radical
 
-_(__[nuget_][35]_ package: __[Radical_][58]_)_
+*([nuget][35] package: [Radical][58])*
 
   * [The message broker][55];
     * [POCO messages][59];
@@ -71,7 +71,7 @@ _(__[nuget_][35]_ package: __[Radical_][58]_)_
 
 ### Radical Windows
 
-_(__[nuget_][35]_ package: __[Radical.Windows_][62]_)_
+*([nuget][35] package: [Radical.Windows][62])*
 
   * Collections:
     * ObservableEntityCollection;
