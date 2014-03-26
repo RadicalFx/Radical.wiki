@@ -12,8 +12,8 @@
 ### MVVM and UI Composition
 
   * [[Quick Start (WPF)]];
-  * [[Quick Start (WinRT)]];
-  * [[Quick Start (WP8)]];
+  * Quick Start (WinRT);
+  * Quick Start (WP8);
 
 ### Radical Presentation: MVVM and UI Composition toolkit
 
@@ -40,12 +40,12 @@
       * [[Intercepting the view model before it is used]];
     * [[The message broker]];
       * [[Built-in messages]];
-      * [[Stand alone message handlers]];
+      * Stand alone message handlers;
     * Abstract*Memento*ViewModel and the Change Tracking Service;
     * [[Focus management]];
     * [WinRT] Charms handling;
       * [WinRT] Settings Charm Conventions plugin;
-  * [[UI Composition]];
+  * UI Composition;
 
 ### Radical
 
