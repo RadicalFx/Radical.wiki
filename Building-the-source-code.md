@@ -9,13 +9,13 @@
 * the test projects runs on MSTest framework;
 * the solution utilizes the NuGet Package restore feature, so be sure to enable it in the Visual Studio options:
 
-![image](images/Building-the-source-code-1.png =400x)
+![image](images/Building-the-source-code-1.png)
 
 ### The build process output
 
 At each build a set of post build events are executed to copy the build output into a predefined location:
 
-![image](images/Building-the-source-code-2.png =200x)
+![image](images/Building-the-source-code-2.png)
 
 a “build” folder is automatically created at the same level of the solution file, within the build folder a folder with the same name of the Build Configuration is created and inside that each project post build event creates its own output, creating a directory for the project, a lib folder and a set of directory for all the supported framework versions.
 
