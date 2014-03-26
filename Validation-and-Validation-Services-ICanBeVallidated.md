@@ -48,7 +48,7 @@ and a view as:
 
 we immediately get full validation support, even with error summary:
 
-**image**
+**[image]**
 
 ##WPF validation support
 
