@@ -23,7 +23,7 @@ _(__[nuget_][35]_ package: __[Radical.Windows.Presentation_][36]_)_
     * [[Castle Windsor]];
     * [[Autofac]];
     * [[Unity (v2 &amp; v3)]];
-    * [[Puzzle Container]] (for WinRT apps);
+    * [[Puzzle Container]] (for WinRT & WP apps);
   * [[Conventions]]:
     * [[Bootstrap conventions]];
     * [[Runtime conventions]];
