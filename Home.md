@@ -29,7 +29,7 @@ _(__[nuget_][35]_ package: __[Radical.Windows.Presentation_][36]_)_
     * [[Runtime conventions]];
   * MVVM;
     * [[AbstractViewModel]];
-    * [[Validation and Validation Services: ICanBeVallidated]];
+    * [[Validation and Validation Services: ICanBeVallidated|Validation]];
     * [[The boot process demystified]];
       * [[Application shutdown]];
       * [[Singleton applications]];
