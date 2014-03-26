@@ -52,8 +52,8 @@
 *([nuget][35] package: [Radical][58])*
 
   * [[The message broker]];
-    * [POCO messages][59];
-  * [Property System][60];
+    * [[POCO messages]];
+  * [[Property System]];
   * Entity and EntityCollection;
   * IBindingListView implementation: EntityView;
   * Change Tracking Service;
@@ -67,7 +67,7 @@
     * EntityViewListChangedObserver;
     * MementoObserver;
     * PropertyObserver;
-  * [Customer Improvement Program][61];
+  * [[Customer Improvement Program]];
 
 ### Radical Windows
 
@@ -85,17 +85,17 @@
       * Column manager;
       * Column header commanding;&nbsp;&nbsp;
       * Auto size, selected **items** binding, sort and item double click management;
-    * [Overlay adorner][63];
-      * [Busy status manager][64];
+    * [[Overlay adorner]];
+      * [[Busy status manager]];
     * Text box:
-      * [Command][65];
-      * [Auto select][66];
-      * [DisableUndoManager][67] (.Net 3.5 only);
-    * [Password][68];
+      * [[Command]];
+      * [[Auto select];
+      * [[DisableUndoManager]] (.Net 3.5 only);
+    * [[Password]];
     * Window control box;
-    * [Generic routed event handler to command behavior][69];
+    * [[Generic routed event handler to command behavior]];
   * Markup:&nbsp;
-    * [Editor binding][70];
+    * [[Editor binding]];
     * Command bindings:
       * Auto command binding;
       * Behavior auto command binding;
