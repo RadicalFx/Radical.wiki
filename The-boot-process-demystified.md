@@ -84,7 +84,7 @@ As soon as the composition container is created the boot process composes itself
 
 *WindsorInstaller(s) and PuzzleSetupDescriptor(s)*
 
-*Windsor container and Puzzle container both have support for installers, or descriptors in Puzzle terminology, we use MEF to compose descriptors at boot time and dramatically simplify the wire-up process required to setup the container. The following is an excerpt of the code used in the WindsorApplicationBootstrapper to setup the container:*
+*[[Windsor container|Castle Windsor]] and [[Puzzle container|Puzzle Container]] both have support for installers, or descriptors in Puzzle terminology, we use MEF to compose descriptors at boot time and dramatically simplify the wire-up process required to setup the container. The following is an excerpt of the code used in the WindsorApplicationBootstrapper to setup the container:*
 
 ```csharp
 [ImportMany]
@@ -128,10 +128,11 @@ public partial class App : Application
 
 After having boot the container the application bootstrapper takes care of configuring the UI Composition system, we’ll discuss what happens in the UI Composition chapter.
 
-ShutdownMode
+**ShutdownMode**
 
 In WPF applications there is the concept of ShutdownMode the application bootstrapper does not change in any way the default value of the Application.Current.ShutdownMode unless explicitly requested by user:
 
+```csharp
 public partial class App : Application
 {
     public App()
@@ -140,16 +141,20 @@ public partial class App : Application
         bootstrapper.OverrideShutdownMode( ShutdownMode.OnLastWindowClose );
     }
 }
-Principal initialization
+```
+
+**Principal initialization**
 
 Once the application services are setup the bootstrapper takes care of setting up the Thread.CurrentPrincipal, the default behavior is to use the current user Windows identity. This behavior can be changed in 2 different ways:
 
-Inheriting from the bootstrapper and overriding the InitializeCurrentPrincipal virtual method;
-Setting a different principal right after the boot process is completed, using the supplied hook;
-Culture & UICulture
+1. Inheriting from the bootstrapper and overriding the InitializeCurrentPrincipal virtual method;
+2. Setting a different principal right after the boot process is completed, using the supplied hook;
+
+**Culture & UICulture**
 
 After setting up the principal and finally returning control to the application the boot process has the option to setup the Culture and the UICulture of the current Thread. The default behavior is to use values of the hosting OS. The default behavior can be overwritten in the following manner:
 
+```csharp
 public partial class App : Application
 {
     public App()
@@ -166,10 +171,13 @@ public partial class App : Application
         } );
     }
 }
-Boot
+```
+
+**Boot**
 
 Once everything is setup the bootstrapper gives us the ability to take part into the boot process before the main window is shown:
 
+```csharp
 public partial class App : Application
 {
     public App()
@@ -181,10 +189,13 @@ public partial class App : Application
         } );
     }
 }
-BootCompleted
+```
+
+**BootCompleted**
 
 The last event in the process is the one used to show the main window, we have the opportunity to be notified using the exposed handler:
 
+```csharp
 public partial class App : Application
 {
     public App()
@@ -196,12 +207,15 @@ public partial class App : Application
         } );
     }
 }
-Some of the state of the boot process are also notified to the application using the message broker.
+```
 
-Intercepting unhandled exceptions
+Some of the state of the boot process are also [[notified to the application using the message broker|Built in messages]].
+
+**Intercepting unhandled exceptions**
 
 if we need to be notified whenever an unhandled exception occurs in our application we can use the provided hook:
 
+```csharp
 public partial class App : Application
 {
     public App()
@@ -213,10 +227,13 @@ public partial class App : Application
             } );
     }
 }
-Handling the application Shutdown
+```
+
+**Handling the application Shutdown**
 
 As for the startup we can also handle the shutdown process of the application:
 
+```csharp
 public partial class App : Application
 {
     public App()
@@ -228,8 +245,11 @@ public partial class App : Application
             } );
     }
 }
+```
+
 When the application shuts down the provided delegate is invoked passing in the reason why the application is shutting down:
 
+```csharp
 public enum ApplicationShutdownReason
 {
     /// <summary>
@@ -255,8 +275,10 @@ public enum ApplicationShutdownReason
     /// </summary>
     ApplicationRequest,
 }
+```
+
 As we can see we can easily determine why the application is shutting down. Currently there is no way from the application bootstrapper to cancel the shutdown process, in order to achieve that we need to subscribe to the ApplicationShutdownRequested message via the message broker.
 
-Someone may have noticed that one of the shutdown reasons is MultipleInstanceNotAllowed, yes Radical can handle singleton application for us with minimal effort, take a look at the singleton applications chapter.
+Someone may have noticed that one of the shutdown reasons is MultipleInstanceNotAllowed, yes Radical can handle singleton application for us with minimal effort, take a look at the [[singleton applications|Singleton applications]] chapter.
 
-The application shutdown chapter discusses all the details of the shutdown process and how to control/invoke it.
+The [[application shutdown|Application shutdown]] chapter discusses all the details of the shutdown process and how to control/invoke it.
