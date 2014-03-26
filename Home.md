@@ -17,7 +17,7 @@
 
 ### Radical Presentation: MVVM and UI Composition toolkit
 
-*([nuget][35] package: [Radical.Windows.Presentation][36])*
+*([nuget][1] package: [Radical.Windows.Presentation][4])*
 
   * [[Inversion of Control]]:
     * [[Castle Windsor]];
@@ -49,7 +49,7 @@
 
 ### Radical
 
-*([nuget][35] package: [Radical][58])*
+*([nuget][1] package: [Radical][2])*
 
   * [[The message broker]];
     * [[POCO messages]];
@@ -71,7 +71,7 @@
 
 ### Radical Windows
 
-*([nuget][35] package: [Radical.Windows][62])*
+*([nuget][1] package: [Radical.Windows][3])*
 
   * Collections:
     * ObservableEntityCollection;
@@ -117,55 +117,8 @@
 
   * Design time data: concepts;
   * how to;
-
-   [29]: http://radical.codeplex.com/wikipage?title=Building%20the%20source%20code
-   [30]: http://radical.codeplex.com/wikipage?title=Sample%20applications
-   [31]: https://radical.codeplex.com/wikipage?title=How%20to%3A%20get%20the%20view%20of%20a%20given%20view%20model
-   [32]: https://radical.codeplex.com/wikipage?title=How%20to%3A%20bi-directional%20communication%20between%20different%20windows%2Fviews
-   [33]: https://radical.codeplex.com/wikipage?title=How%20to%3A%20handle%20the%20busy%20status%20during%20async%2Flong%20running%20operations
-   [34]: http://radical.codeplex.com/wikipage?title=Quick%20start
-   [35]: http://nuget.org
-   [36]: http://nuget.org/packages/Radical.Windows.Presentation (http://nuget.org/packages/Radical.Windows.Presentation)
-   [37]: http://radical.codeplex.com/wikipage?title=Inversion%20of%20Control
-   [38]: http://radical.codeplex.com/wikipage?title=IoC%3A%20Castle%20Windsor
-   [39]: https://radical.codeplex.com/wikipage?title=IoC%3A%20Autofac
-   [40]: https://radical.codeplex.com/wikipage?title=IoC%3A%20Unity%20%28v2%20%26%20v3%29
-   [41]: http://radical.codeplex.com/wikipage?title=IoC%3A%20Puzzle%20Container
-   [42]: http://radical.codeplex.com/wikipage?title=Conventions
-   [43]: http://radical.codeplex.com/wikipage?title=Bootstrap%20conventions
-   [44]: http://radical.codeplex.com/wikipage?title=Runtime%20conventions
-   [45]: http://radical.codeplex.com/wikipage?title=MVVM%3A%20AbstractViewModel
-   [46]: http://radical.codeplex.com/wikipage?title=Validation%20and%20Validation%20Services%3A%20ICanBeValidated
-   [47]: http://radical.codeplex.com/wikipage?title=The%20boot%20process%20demystified
-   [48]: http://radical.codeplex.com/wikipage?title=Application%20Shutdown
-   [49]: http://radical.codeplex.com/wikipage?title=Singleton%20Applications
-   [50]: http://radical.codeplex.com/wikipage?title=WinRT%20boot%20process%20peculiarities
-   [51]: http://radical.codeplex.com/wikipage?title=The%20%E2%80%9CIViewResolver%E2%80%9D%3A%20how%20to%20get%20view%20instances%20at%20runtime
-   [52]: http://radical.codeplex.com/wikipage?title=Default%20view%20behaviors
-   [53]: http://radical.codeplex.com/wikipage?title=Callback%20expectations
-   [54]: http://radical.codeplex.com/wikipage?title=Intercepting%20the%20ViewModel%20before%20it%20is%20used
-   [55]: http://radical.codeplex.com/wikipage?title=The%20message%20broker
-   [56]: http://radical.codeplex.com/wikipage?title=Message%20Broker%3A%20built-in%20messages
-   [57]: http://radical.codeplex.com/wikipage?title=Managing%20Focus%20from%20the%20ViewModel
-   [58]: http://nuget.org/packages/Radical (http://nuget.org/packages/Radical.Windows.Presentation)
-   [59]: http://radical.codeplex.com/wikipage?title=Message%20broker%3A%20POCO%20Messages
-   [60]: http://radical.codeplex.com/wikipage?title=Property%20System
-   [61]: http://radical.codeplex.com/wikipage?title=Customer%20Improvement%20Program
-   [62]: http://nuget.org/packages/Radical.Windows
-   [63]: https://radical.codeplex.com/wikipage?title=Overlay%20adorner
-   [64]: https://radical.codeplex.com/wikipage?title=The%20BusyStatusManager
-   [65]: https://radical.codeplex.com/wikipage?title=TextBox%3A%20Command
-   [66]: https://radical.codeplex.com/wikipage?title=TextBox%3A%20AutoSelect
-   [67]: https://radical.codeplex.com/wikipage?title=TextBox%3A%20DisableUndoManager%20%28.Net%203.5%20only%29
-   [68]: https://radical.codeplex.com/wikipage?title=Password%20Behaviors
-   [69]: http://radical.codeplex.com/wikipage?title=Generic%20routed%20event%20handler%20to%20command%20behavior
-   [70]: http://radical.codeplex.com/wikipage?title=Editor%20binding
-   [71]: https://www.codeplex.com/site/users/view/topics
-   [72]: https://www.codeplex.com/site/login?RedirectUrl=https%3A%2F%2Fradical.codeplex.com%2Fdocumentation%3FFocusElement%3DComment
-   [73]: http://developermedia.com/
-   [74]: http://codeplex.codeplex.com/wikipage?title=Start%20a%20Project&amp;referringTitle=home&amp;ProjectName=codeplex#Donate
-   [75]: https://www.codeplex.com/site/help
-   [76]: https://radical.codeplex.com/site/legal/privacy
-   [77]: https://www.codeplex.com/site/legal/terms
-   [78]: https://www.codeplex.com/site/legal/conduct
   
+[1]: http://nuget.org
+[2]: http://nuget.org/packages/Radical
+[3]: http://nuget.org/packages/Radical.Windows
+[4]: http://nuget.org/packages/Radical.Windows.Presentation
