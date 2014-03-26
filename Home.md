@@ -89,7 +89,7 @@
       * [[Busy status manager]];
     * Text box:
       * [[Command]];
-      * [[Auto select];
+      * [[Auto select]];
       * [[DisableUndoManager]] (.Net 3.5 only);
     * [[Password]];
     * Window control box;
