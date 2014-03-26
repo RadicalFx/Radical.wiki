@@ -1,4 +1,4 @@
-*Frictionless: convention based*
+###Frictionless: convention based
 
 Our first aim is to remove friction, it is not always easy and cannot be done every single time, but one thing that can give a lot of benefits in this area is to move from a configuration based toolkit to a convention based toolkit, I suppose that this concept is widely accepted and is nothing new.
 
