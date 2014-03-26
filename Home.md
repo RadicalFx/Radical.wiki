@@ -1,50 +1,51 @@
 ### Introduction
 
-  * [Building the source code][29];
-  * [Included sample applications][30];
+  * [[Building the source code]];
+  * [[Included sample applications]];
 
 ### How to
 
-  * [How to: get the view of a given view model][31];
-  * [How to: bi-directional communication between different windows/views][32];
-  * [How to: handle the busy status during async/long running operations][33];
+  * [[How to: get the view of a given view model]];
+  * [[How to: bi-directional communication between different windows/views]];
+  * [[How to: handle the busy status during async/long running operations]];
 
 ### MVVM and UI Composition
 
   * [[Quick Start (WPF)]];
   * [[Quick Start (WinRT)]];
+  * [[Quick Start (WP8)]];
 
 ### Radical Presentation: MVVM and UI Composition toolkit
 
 _(__[nuget_][35]_ package: __[Radical.Windows.Presentation_][36]_)_
 
-  * [Inversion of Control][37]:
-    * [Castle Windsor][38];
-    * [Autofac][39];
-    * [Unity (v2 &amp; v3)][40];
-    * [Puzzle Container][41] (for WinRT apps);
-  * [Conventions][42]:
-    * [Bootstrap conventions][43];
-    * [Runtime conventions][44];
+  * [[Inversion of Control]]:
+    * [[Castle Windsor]];
+    * [[Autofac]];
+    * [[Unity (v2 &amp; v3)]];
+    * [[Puzzle Container]] (for WinRT apps);
+  * [[Conventions]]:
+    * [[Bootstrap conventions]];
+    * [[Runtime conventions]];
   * MVVM;
-    * [AbstractViewModel][45];
-    * [Validation and Validation Services: ICanBeVallidated][46];
-    * [The boot process demystified][47];
-      * [Application shutdown][48];
-      * [Singleton applications][49];
-      * [WinRT peculiarities][50];
-    * [The “IViewResolver”][51]: how to get view instances at runtime;
-      * [Default view behaviors][52];
-      * [Callback expectations][53]: intercepting view lifecycle events in the view model;
-      * [Intercepting the view model before it is used][54];
-    * [The message broker][55];
-      * [Built-in messages][56];
-      * Stand alone message handlers;
-    * Abstract_Memento_ViewModel and the Change Tracking Service;
-    * [Focus management][57];
+    * [[AbstractViewModel]];
+    * [[Validation and Validation Services: ICanBeVallidated]];
+    * [[The boot process demystified]];
+      * [[Application shutdown]];
+      * [[Singleton applications]];
+      * [[WinRT peculiarities]];
+    * [[The “IViewResolver”]]: how to get view instances at runtime;
+      * [[Default view behaviors]];
+      * [[Callback expectations]]: intercepting view lifecycle events in the view model;
+      * [[Intercepting the view model before it is used]];
+    * [[The message broker]];
+      * [[Built-in messages]];
+      * [[Stand alone message handlers]];
+    * Abstract*Memento*ViewModel and the Change Tracking Service;
+    * [[Focus management]];
     * [WinRT] Charms handling;
       * [WinRT] Settings Charm Conventions plugin;
-  * UI Composition;
+  * [[UI Composition]];
 
 ### Radical
 
