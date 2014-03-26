@@ -1,5 +1,3 @@
-# Radical - WiKi
-
 ### Introduction
 
   * [Building the source code][29];
