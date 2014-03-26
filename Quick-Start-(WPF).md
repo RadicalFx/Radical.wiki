@@ -42,4 +42,4 @@ The application boots, all the default and required services (for MVVM and UI Co
 
 ## What’s next
 
-The best topic to read now is basic [[concepts about the ViewModel|MVVM: AbstractViewModel]].
+The best topic to read now is basic [[concepts about the ViewModel|AbstractViewModel]].
