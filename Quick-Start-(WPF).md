@@ -25,8 +25,6 @@ In order to fully support all the Radical features the Blend SDK is required (on
 	* A WPF window named Main**View**.xaml (*View is important for the default conventions);
 	* A class Main**ViewModel** (<*ViewName*>ViewModel is important for the default conventions);
 * In the app.xaml.cs add a single line of code:
-
-	![image](images/quickstart.png)
 	
 	```csharp
 	public partial class App : Application
@@ -34,7 +32,7 @@ In order to fully support all the Radical features the Blend SDK is required (on
     	public App()
     	{
     		var bootstrapper = new WindsorApplicationBootstrapper<Presentation.MainView>();
-    		}
+    	}
 	}
 	```
 
