@@ -45,7 +45,7 @@
     * [[Focus management]];
     * [WinRT] Charms handling;
       * [WinRT] Settings Charm Conventions plugin;
-  * UI Composition;
+  * [[UI Composition]];
 
 ### Radical
 
