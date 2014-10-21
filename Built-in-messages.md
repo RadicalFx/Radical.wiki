@@ -64,9 +64,17 @@ The following messages are broadcasted or dispatched by the infrastructure when 
 
   * **dispatched synchronously** by the infrastructure to notify that the a view and an associated ViewModel is closing, this event is dispatched synchronously to allow subscribers to easily cancel the close process using a well known approach similar to the one exposed by the .net CancelEventArgs.
 
+* ViewLoaded:
+
+  * **broadcasted** *asynchronously* by the infrastructure to notify that a view has been loaded.
+
 * ViewModelLoaded:
 
-  * **broadcasted** *asynchronously* by the infrastructure to notify that a view and an associated ViewModel has been loaded.
+  * **broadcasted** *asynchronously* by the infrastructure to notify that a ViewModel has been loaded.
+
+*Note*:
+
+ViewLoaded and ViewModelLoaded messages are broadcasted only under cetain circumstancies, depending on the result of the ShouldNotifyViewLoaded and ShouldNotifyViewModelLoaded [conventions](Runtime-conventions).
 
 * ViewModelShown:
 
