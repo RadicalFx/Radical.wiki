@@ -58,7 +58,7 @@ The following messages are broadcasted or dispatched by the infrastructure when 
 
 * ViewModelClosed:
 
-  * **broadcasted** asynchronously_ by the infrastructure to notify that a view and an associated ViewModel has been closed.
+  * **broadcasted** asynchronously by the infrastructure to notify that a view and an associated ViewModel has been closed.
 
 * ViewModelClosing:
 
