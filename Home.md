@@ -2,6 +2,9 @@
 
   * [[Building the source code]];
   * [[Included sample applications]];
+  * [[Release management process]];
+  * [[A note on versioning]];
+  * [[Contribution guideline]];
 
 ### How to
 
