@@ -139,14 +139,30 @@ The MySampleView and it ViewModel, MySampleViewModel, will be automatically inje
 
 #### Declarative
 
-#### Regions and MVVM
+The last option, to inject a `View` in a specific `region`, is to decorate the `View` class with the `InjectViewInRegionAttribute`:
+
+```csharp
+[InjectViewInRegion( Named = "MyRegion" )]
+class MyUserControlView : UserControl
+{
+
+}
+```
+
+In the above sample, at runtime, the UI Composition engine will inject an instance of the `MyUserControlView` into the region named "MyRegion".
 
 ## Region implementations
 
+As previously said Radical has 3 different region types: `IContentRegion<T>`, `IElementsRegion<T>` and `ISwitchingElementsRegion<T>`. Each region type has a default implementation.
+
 ### ContentPresenterRegion
+
+A `ContentPresenterRegion` is a `IContentRegion<ContentPresenter>` that can be applied to a `ContentPresenter UIElement`.
 
 ### PanelRegion
 
+A `PanelRegion` is a `IElementsRegion<Panel>`, given that a `Panel` is an abstract class, this region can be used with any `UIElement` that inherits from `Panel`, such as a `StackPanel`.
+
 ### TabControlRegion
 
-## Implementing a custom region
+A `TabControlRegion` is an implementation of the `ISwitchingElementsRegion<TabControl>` and can be used with a `TabControl`.
