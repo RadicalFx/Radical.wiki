@@ -10,4 +10,6 @@ We use the following [semantic versioning policy](http://semver.org/):
     alpha|beta|rc   - pre-release extensions
     build           - increments on each build.
 
-Additional labels for pre-release and build metadata are available as extensions to the MAJOR.MINOR.PATCH format (alpha, beta, rc). Build metadata SHOULD be ignored when determining version precedence.
+Additional labels for pre-release and build metadata are available as extensions to the MAJOR.MINOR.PATCH format (alpha, beta, rc).
+
+_Build metadata SHOULD be ignored when determining version precedence._
