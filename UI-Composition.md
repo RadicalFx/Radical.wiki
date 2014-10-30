@@ -4,16 +4,22 @@ Radical offers a fully flagged UI Composition engine based on the concept of reg
 
 ## Concepts
 
-A `region` is a named injectable portion of the UI where other components can inject their on content. A region is *attached* to a `DependencyObject` on the UI, depending of the type of the object the region is attached to the region behavior changes. Radical has 3 different main region types:
+A `region` is a named injectable portion of the UI where other components can inject their on content. A region is *attached* to a `DependencyObject` on the UI, depending on the type of the object the region is attached to the region behavior changes. Radical has 3 different main region types:
 
 * `IContentRegion<T>`: a content region is thought for a `ContentPresenter` or a `ContentControl` UIElement, it can host one single content at a time and each time a new content is set the previous one will be removed;
-* `IElementsRegion<T>`: an elements region can host multiple contents at a time, it is thought for a `Panel` UIElement, so each WPF control that inherits from panel, such as the `StackPanel`, can be used with an `IElementsRegion`; Content from an `IElementsRegion` can be added or removed and will be avaialable depending on the logic impelmented by the underlying UIElement;
+* `IElementsRegion<T>`: an elements region can host multiple contents at a time, it is thought for a `Panel` UIElement, so each WPF control that inherits from panel, such as the `StackPanel`, can be used with an `IElementsRegion`; Content from an `IElementsRegion` can be added or removed and will be available depending on the logic implemented by the underlying UIElement;
 * `ISwitchingElementsRegion<T>`: a switching elements region is an element region that, other than being able to host multiple elements at a time, has also the concept of an active element that can change over time; a typical sample is a `TabControl` where each `TabItem` can be seen;
+
+*Note*: each time a content is removed from a region its lifecycle is managed as every View/ViewModel:
+
+* View and ViewModel will be released;
+* If View or ViewModel implements `IDisposable` they will be disposed;
+* If View or ViewModel implements `IExpectViewClosedCallback` they will receive a callback notification;
 
 Each region is characterized by 2 main attributes:
 
-* is owned by a `Region Manager`, an `IRegionManager` implementation;
-* has a unique name in the set of regions owned by the same region manager;
+* is owned by a Region Manager, an `IRegionManager` implementation;
+* has a unique name in the set of regions owned by the same Region Manager;
 
 A `RegionManager` is automatically created by the UI Composition engine as soon as a region is added to a `View`, a `RegionManager` is bound to a WPF `Window` instance.
 
@@ -36,7 +42,7 @@ In the above sample one single RegionManager will be created at runtime.
 
 ### Region markup definition
 
-First define a region in the XAML where is needed:
+First define a region in the XAML where is needed and attach it to the `UIElement` that requires injection:
 
 ```xaml
 <Window x:Class="Samples.Presentation.MyView"
@@ -54,17 +60,21 @@ First define a region in the XAML where is needed:
 </Window>
 ```
 
-Remarks:
+**Remarks**
 
 * The `rg` namespace declaration pointing to the Radical region namespace `http://schemas.topics.it/wpf/radical/windows/presentation/regions`;
 * A region is attached to a `UIElement` via the `Region` attached property of the `RegionService` element;
 * A region is declared as a markup extension whose primary role is to define the region type and the region name;
 
-As soon as we define a region the UI Composition engine will create a `RegionManager` to host the region, RegionManager whose lifecycle is **bound** to the lifecycle of the hosting `Window`. If the region is defined in a `UserControl` the RegionManager lifecycle will be **bound** to the lifecycle of the `Window` hosting the UserControl.
+As soon as we define a region the UI Composition engine, at runtime, will create a `RegionManager` to host the region, RegionManager whose lifecycle is **bound** to the lifecycle of the hosting `Window`. If the region is defined in a `UserControl` the RegionManager lifecycle will be **bound** to the lifecycle of the `Window` hosting the UserControl.
 
 ### Region Injection
 
-#### Manual
+Once a region is defined in the XAML we need to inject some content, we can inject content in a region in 3 different ways: manually, using partial views or using a declarative approach.
+
+#### Manual injection
+
+Once e View contains a region each that View is loaded a `ViewLoaded` message is broadcasted to notify that the View has been loaded:
 
 ```csharp
 class MyViewLoadedHandler : MessageHandler<ViewLoaded>, INeedSafeSubscription
@@ -92,12 +102,25 @@ class MyViewLoadedHandler : MessageHandler<ViewLoaded>, INeedSafeSubscription
 	}
 }
 ```
+
+In the above sample we are defining a message handler to handle the `ViewLoaded` message, overriding the `OnShouldHandle` method to define a rule to handle only the ViewLoaded event related to the View we are interested in.
+
+In the `Handle` method we utilize:
+
+* the `RegionService` to determine is the View has a `RegionManager`;
+* if the View has a region manager
+    * we resolve the content to inject;
+    * retrieve a reference to the region manager and to the region;
+    * inject the content;
+
 Resources:
 
 * Radical built-in messages: https://github.com/RadicalFx/radical/wiki/Built-in-messages
 * Runtime conventions: https://github.com/RadicalFx/radical/wiki/Runtime-conventions
 
 #### Automatic (aka Partial regions)
+
+#### Declarative
 
 #### Regions and MVVM
 
