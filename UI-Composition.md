@@ -115,8 +115,8 @@ In the `Handle` method we utilize:
 
 Resources:
 
-* Radical built-in messages: https://github.com/RadicalFx/radical/wiki/Built-in-messages
-* Runtime conventions: https://github.com/RadicalFx/radical/wiki/Runtime-conventions
+* [Radical built-in messages](Built-in-messages)
+* [Runtime conventions](Runtime-conventions)
 
 #### Automatic (aka Partial regions)
 
