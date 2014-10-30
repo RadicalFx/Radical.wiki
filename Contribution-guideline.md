@@ -1,5 +1,3 @@
-## Contribution Guideline
-
 Your contributions to Radical are very welcome.
 If you find a bug, please raise it as an issue.
 Even better fix it and send a pull request.
