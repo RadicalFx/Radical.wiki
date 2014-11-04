@@ -35,13 +35,13 @@ public interface IConventionsHandler
 
 * **ResolveViewType**: The ResolveViewType convention is currently under development and not used, but basically does the opposite stuff, using the same default behavior, as the ResolveViewModelType convention. The toolkit utilizes a view first approach, thus resolving the view type given the view model type is not required, you can use this convention to implement a view model first based approach.
 
-* **ViewReleaseHandler**
+* **ViewReleaseHandler**: the `ViewReleaseHandler` is called each time a `View` should be released, this handler is responsible to release the `View` and its associated `ViewModel` if any. This handler also unsubscribe, if allowed by the `ShouldUnsubscribeViewModelOnRelease` convention, the `ViewModel` from all the subscriptions registered with the `MessageBroker`.
 
-* **ShouldReleaseView**
+* **ShouldReleaseView**: determines if a `View` should be released when required.
 
-* **ShouldUnsubscribeViewModelOnRelease**
+* **ShouldUnsubscribeViewModelOnRelease**: determines if `ViewModel` subscriptions should be unsubscribed at release time.
 
-* **ShouldUnregisterRegionManagerOfView**
+* **ShouldUnregisterRegionManagerOfView**: internally used by the UI Composition engine to determine if a region manager should be destroyed when the owner `View` is released, the default behavior is to destroy region managers only if the `View` is not a singleton view.
 
 * **FindHostingWindowOf**: This convention is currently used to find the Window that hosts a given view model. It is pretty useful to get a reference to the Window object that hosts, in its visual tree a View Model data bound to a UserControl.
 
