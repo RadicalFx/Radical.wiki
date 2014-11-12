@@ -7,7 +7,7 @@ In Radical we follow a set of rules to prepare and publish a new release:
     * to include a different amount of lines add a HR (--) to the issue first comment;
     * the issue must be labeled at least with one, and only one, of the following labels: Bug, Feature, Improvement;
 * Associate the issue to the milestone;
-* Use [GitFlow](http://scottchacon.com/2011/08/31/github-flow.html) to commit changes;
+* Use [GitHub Flow](http://scottchacon.com/2011/08/31/github-flow.html) to commit changes;
 * Associate a commit with an issue and close it;
 * Publish the release associated to the milestone;
 
