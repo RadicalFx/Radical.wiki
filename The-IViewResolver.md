@@ -42,4 +42,9 @@ class SampleViewModel
 }
 ```
 
-We are using the simplest possible approach in order to keep the sample complexity really low. In this case we are violating the MVVM pattern because we are dealing with a view within the ViewModel, in the chapter related to the MessageBroker we’ll see how to avoid this mix.
+We are using the simplest possible approach in order to keep the sample complexity really low.
+
+### Notes
+
+* In the above sample we are violating the MVVM pattern because we are dealing with a view within the ViewModel, in the chapter related to the MessageBroker we’ll see how to avoid this mix.
+* A view does not require a view model to work properly, the IViewResolver can resolve a view that does not have a view model;
