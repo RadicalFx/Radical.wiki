@@ -30,6 +30,7 @@
   * [[Conventions]]:
     * [[Bootstrap conventions]];
     * [[Runtime conventions]];
+    * [[Conventions override]];
   * MVVM;
     * [[AbstractViewModel]];
     * [[Validation and Validation Services: ICanBeVallidated|Validation and Validation Services ICanBeVallidated]];
