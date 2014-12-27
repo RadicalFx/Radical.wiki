@@ -10,4 +10,4 @@ We use the following [semantic versioning policy](http://semver.org/):
     extensions      - pre-release extensions
     version         - pre-release version
 
-Check the [ReleaseNotes.md](https://github.com/RadicalFx/radical/blob/develop/ReleaseNotes.md) for the version history of all the Radical's packages.
+Check the [Release pages](https://github.com/RadicalFx/radical/releases) for the version history of all the Radical's packages.
