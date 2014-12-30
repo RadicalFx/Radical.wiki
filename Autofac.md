@@ -13,7 +13,7 @@ sealed partial class App : Application
 ```
 
 for a detailed explanation of what’s going on take look at the Quick Start.
-In the case you need to register your own components in Autofac and the provided Bootstrap conventions does not satisfies your requirements you can leverage the power of Autofac module installer and MEF: drop a class like the following in your assembly:
+In the case you need to register your own components in Autofac and the provided Bootstrap conventions does not satisfies your requirements you can leverage the power of Autofac module installer and MEF, drop a class like the following in your assembly:
 
 ```c#
 public class DefaultModule : IAutofacModule
