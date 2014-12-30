@@ -12,7 +12,7 @@ public partial class App : Application
 }
 ```
 
-In the case you need to register your own components in Windsor and the provided Bootstrap conventions does not satisfies your requirements you can leverage the power of Windsor Installers and MEF: drop a class like the following in your assembly:
+In the case you need to register your own components in Windsor and the provided Bootstrap conventions does not satisfies your requirements you can leverage the power of Windsor Installers and MEF, drop a class like the following in your assembly:
 
 ```c#
 [Export( typeof( IWindsorInstaller ) )]
