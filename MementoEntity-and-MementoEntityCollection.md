@@ -21,12 +21,13 @@ var isChanged = memento.IsChanged; //true
 var canUndo = memento.CanUndo; //true
 ```
 
-Calling `memento.Undo()` will trigger the undo of the last operation, we can call undo until CanUndo is true rolling back change by change, that in the above sample will revert back the `LastName` property value to its default value.
+Calling `memento.Undo()` will trigger the undo of the last operation, we can call undo until `CanUndo` is `true` rolling back change by change, that in the above sample will revert back the `LastName` property value to its default value.
 
-The requirement to achieve above is that the `Person` class is a Radical *memento* entities:
+The requirement to achieve the above is that the `Person` class is a Radical *memento* entity:
 
 ```csharp
-class Person : MementoEntity{   
+class Person : MementoEntity
+{   
     public String FirstName
     {
         get { return this.GetPropertyValue( () => this.FirstName ); }
