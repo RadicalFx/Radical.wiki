@@ -44,7 +44,7 @@
     * [[The message broker]];
       * [[Built-in messages]];
       * Stand alone message handlers;
-    * Abstract*Memento*ViewModel and the Change Tracking Service;
+    * [[Abstract*Memento*ViewModel and the Change Tracking Service]];
     * [[Focus management]];
     * [WinRT] Charms handling;
       * [WinRT] Settings Charm Conventions plugin;
@@ -59,17 +59,17 @@
   * [[Property System]];
   * Entity and EntityCollection;
   * IBindingListView implementation: EntityView;
-  * Change Tracking Service;
-    * MementoEntity and MementoEntityCollection;
-    * Handling change tracking in a simple model;
-    * Handling change tracking in collections and complex objects graph;
-    * Property Metadata for the Change Tracking Service;
+  * [[Change Tracking Service]];
+    * [[MementoEntity and MementoEntityCollection]];
+    * [[Handling change tracking in a simple model]];
+    * [[Handling change tracking in collections and complex objects graph]];
+    * [[Property Metadata for the Change Tracking Service]];
   * System.Enum metadata and localization;
-  * Observers: concepts;
-    * BrokerObserver;
+  * [[Observers: concepts]];
+    * [[BrokerObserver]];
     * EntityViewListChangedObserver;
-    * MementoObserver;
-    * PropertyObserver;
+    * [[MementoObserver]];
+    * [[PropertyObserver]];
   * [[Customer Improvement Program]];
 
 ### Radical Windows
