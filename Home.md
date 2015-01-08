@@ -34,20 +34,22 @@
     * [[AbstractViewModel]];
     * [[Validation and Validation Services: ICanBeVallidated|Validation and Validation Services ICanBeVallidated]];
     * [[The boot process demystified]];
-      * [[Application shutdown]];
-      * [[Singleton applications]];
-      * [[WinRT peculiarities]];
+        * [[Application shutdown]];
+        * [[Singleton applications]];
+        * [[WinRT peculiarities]];
     * [[The “IViewResolver”|The IViewResolver]]: how to get view instances at runtime;
-      * [[Default view behaviors]];
-      * [[Callback expectations]]: intercepting view lifecycle events in the view model;
-      * [[Intercepting the view model before it is used]];
+        * [[Default view behaviors]];
+        * [[Callback expectations]]: intercepting view lifecycle events in the view model;
+        * [[Intercepting the view model before it is used]];
     * [[The message broker]];
-      * [[Built-in messages]];
-      * Stand alone message handlers;
+        * [[Built-in messages]];
+        * Stand alone message handlers;
     * [[Abstract*Memento*ViewModel and the Change Tracking Service]];
+        * [[Handling change tracking in a simple ViewModel]];
+        * [[Handling change tracking in collections and complex ViewModels graph]];
     * [[Focus management]];
     * [WinRT] Charms handling;
-      * [WinRT] Settings Charm Conventions plugin;
+        * [WinRT] Settings Charm Conventions plugin;
   * [[UI Composition]];
 
 ### Radical
