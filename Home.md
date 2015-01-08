@@ -67,7 +67,7 @@
   * System.Enum metadata and localization;
   * [[Observers: concepts]];
     * [[BrokerObserver]];
-    * EntityViewListChangedObserver;
+    * [[EntityViewListChangedObserver]];
     * [[MementoObserver]];
     * [[PropertyObserver]];
   * [[Customer Improvement Program]];
