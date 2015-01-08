@@ -16,9 +16,9 @@ person.Addresses.Add( address );
 Given the above code snippet we have basically 2 requirements:
 
 * Know the state of the graph:
-    * Is changed?
-    * There is something that can be undone?
-    * There is something that can be redone?
+    * Is it changed?
+    * Is there something that can be undone?
+    * Is there something that can be redone?
 * Change the state of the graph:
     * Accept all changes at once;
     * Reject all changes at once;
