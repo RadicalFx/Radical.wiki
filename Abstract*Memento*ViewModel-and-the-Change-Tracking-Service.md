@@ -28,7 +28,8 @@ class MainViewModel : AbstractMementoViewModel
     public MainViewModel()
     {
         var memento = new ChangeTrackingService();
-        memento.Attach( this );	    }
+        memento.Attach( this );	
+    }
 }
 ```
 
@@ -56,7 +57,8 @@ class MainViewModel : AbstractMementoViewModel
         var memento = new ChangeTrackingService();
         memento.Attach( this );
         
-        this.Text = "text property default value";    }
+        this.Text = "text property default value";
+    }
     
     public String Text
     {
@@ -66,7 +68,7 @@ class MainViewModel : AbstractMementoViewModel
 }
 ```
 
-Setting te `Text` property default/initial value in the above sample will trigger the ChangeTrackingService that now reports its state as changed: `IsChanged` equals `true`.
+Setting the `Text` property default/initial value in the above sample will trigger the ChangeTrackingService that now reports its state as changed: `IsChanged` equals `true`.
 
 In the above minimalistic sample it is obvious that the easiest solution is to set the property value *before* attaching the graph to the memento, but this is not always possible:
 
@@ -78,7 +80,8 @@ class MainViewModel : AbstractMementoViewModel
         var memento = new ChangeTrackingService();
         memento.Attach( this );
         
-        this.SetInitialPropertyValue( () => Text, "text property default value" );    }
+        this.SetInitialPropertyValue( () => Text, "text property default value" );
+    }
     
     public String Text
     {
