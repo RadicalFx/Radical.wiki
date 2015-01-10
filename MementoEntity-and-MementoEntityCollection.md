@@ -64,4 +64,5 @@ Calling `memento.Undo()` will trigger the undo of the last operation that in the
 We can do more:
 
 * [[Handling change tracking in a simple model]];
-* [[Handling change tracking in collections and complex objects graph]];
+* [[Handling change tracking in collections]];
+* [[Handling change tracking in complex objects graph]];
