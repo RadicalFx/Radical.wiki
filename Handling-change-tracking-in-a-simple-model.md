@@ -41,4 +41,4 @@ The memento keeps tracks of a stack of changes in the exact same order they happ
 
 Calling `AcceptChanges()` on a memento instance will flush all the recorded changes considering the models as unchanged. Calling `RejectChanges()` will revert all the tracked models to their original state, or to the state we called `AcceptChanges()` last time.
 
-The same applies also to collections: [[Handling Change Tracking in collections and complex objects graph]]
+The same applies also to collections: [[Handling Change Tracking in collections]]

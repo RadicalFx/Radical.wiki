@@ -64,8 +64,10 @@
   * [[Change Tracking Service]];
     * [[MementoEntity and MementoEntityCollection]];
     * [[Handling change tracking in a simple model]];
-    * [[Handling change tracking in collections and complex objects graph]];
+    * [[Handling change tracking in collections]];
+    * [[Handling change tracking in complex objects graph]];
     * [[Property Metadata for the Change Tracking Service]];
+    * [[Change Tracking Service API]];
   * System.Enum metadata and localization;
   * [[Observers: concepts]];
     * [[BrokerObserver]];

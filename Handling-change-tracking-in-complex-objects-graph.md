@@ -1,0 +1,1 @@
+We briefly introduced [[MementoEntity and MementoEntityCollection]] and seen how to [[track changes in a simple graph|Handling change tracking in a simple model]] and in [[collections|Handling change tracking in collections]].
