@@ -24,4 +24,4 @@ memento.Undo(); //the person instance is removed from the collection
 memento.Redo(); //the person instance is added once again to the collection
 ```
 
-As expected the changes stack is handled in the correct order. 
+As expected the changes stack is handled in the correct order. The next step is to understand how to [[handle change tracking in complex objects graph|Handling change tracking in complex objects graph]].
