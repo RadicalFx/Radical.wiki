@@ -66,6 +66,7 @@
     * [[Handling change tracking in a simple model]];
     * [[Handling change tracking in collections]];
     * [[Handling change tracking in complex objects graph]];
+    * [[Atomic operations]];
     * [[Change Tracking Service API]];
     * [[Property Metadata for the Change Tracking Service]];
   * System.Enum metadata and localization;
