@@ -1,10 +1,10 @@
 The [[AbstractViewModel]] base class provides us a way to create `ViewModels` with a set of base features that satisfiers most of the basic requirements.
 
-When dealing with complex MVVM based application we sometimes need to deal with the user editing graph of objects, changing property values and/or adding/removing items from and to collections. The end user is generally used to editors, such as Microsoft Word, that provides rich editing features with Undo/Redo support.
+When dealing with complex MVVM based application we sometimes need to deal with the user editing graph of objects, changing property values and/or adding/removing items from and to collections; the end user is generally used to editors, such as Microsoft Word, that provides rich editing features with Undo/Redo support.
 
 Implementing Undo/Redo like features is not as simple as it can appear in the first place, Radical supports a feature called `Memento`, based on the memento pattern, that allows us to easily implement a change tracking system with fine grain control over what is going on and with a rich set of features out of the box.
 
-The first, and easy, step to start using `Memento` is to inherit ViewModel from the `AbstractMementoViewModel` class:
+The first, and easy, step to start using `Memento` is to inherit our `ViewModels` from the `AbstractMementoViewModel` class:
 
 ```csharp
 class MainViewModel : AbstractMementoViewModel
@@ -15,12 +15,12 @@ class MainViewModel : AbstractMementoViewModel
 
 The above code immediately enrich our `ViewModel` with change tracking capabilities, nothing else needs to be done in order to implement a basic Undo/Redo support in the ViewModel except writing properties using the Radical [[Property System]].
 
-Given that an object graph can be complex and shaped as we like we need a single entry point to achieve at least to goals:
+Given that an object graph can be complex and shaped as we like we need a single entry point to achieve at least two goals:
 
 * Access the current state of the graph;
 * Control the state of the graph;
 
-The one component to rule both aspects is the [[Change Tracking Service]]. The next step is to create a ChangeTrackingService instance to control the memento state of the model.
+The one component to rule both aspects is the [[Change Tracking Service]]. The next step is to create a ChangeTrackingService instance to control the state of the model.
 
 ```csharp
 class MainViewModel : AbstractMementoViewModel
@@ -35,7 +35,7 @@ class MainViewModel : AbstractMementoViewModel
 
 We created a new instance of the memento service and instructed it to keep track changes that will occur to `this` instance.
 
-Once we setup the memento we can access the state of the graph via its properties such as `IsChanged`, `CanUndo` and `CanRedo`, or we can control the state of the graph view the exposed methods, such as, but not only, `AcceptChanges()`, `RejectChanges()`, `Undo()` or `Redo()`.
+Once we setup the memento we can access the state of the graph via its properties such as `IsChanged`, `CanUndo` and `CanRedo`, or we can control the state of the graph via the exposed methods, such as, but not only, `AcceptChanges()`, `RejectChanges()`, `Undo()` or `Redo()`.
 
 As we said in order to allow a transparent tracking we need to leverage the power of the Radical property system, using properties as the following will immediately trigger the memento and will start keeping track of changes:
 
@@ -93,7 +93,7 @@ class MainViewModel : AbstractMementoViewModel
 
 The `SetInitialPropertyValue`  method is aware of the fact that a memento can listen to changes and it won't trigger any change in the state.
 
-Note: the `SetInitialPropertyValue` is a shortcut to access the metadata of the `Text` property. It is exactly the same as:
+Note: the `SetInitialPropertyValue` is a shortcut to access the metadata of the `Text` property, it is exactly the same as:
 
 ```csharp
 this.GetPropertyMetadata( () => this.Text )
