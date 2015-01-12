@@ -72,9 +72,9 @@
   * System.Enum metadata and localization;
   * [[Observers: concepts]];
     * [[PropertyObserver]];
+    * [[MementoObserver]];
     * [[BrokerObserver]];
     * [[EntityViewListChangedObserver]];
-    * [[MementoObserver]];
   * [[Customer Improvement Program]];
 
 ### Radical Windows
