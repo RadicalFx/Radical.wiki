@@ -71,10 +71,10 @@
     * [[Property Metadata for the Change Tracking Service]];
   * System.Enum metadata and localization;
   * [[Observers: concepts]];
+    * [[PropertyObserver]];
     * [[BrokerObserver]];
     * [[EntityViewListChangedObserver]];
     * [[MementoObserver]];
-    * [[PropertyObserver]];
   * [[Customer Improvement Program]];
 
 ### Radical Windows
