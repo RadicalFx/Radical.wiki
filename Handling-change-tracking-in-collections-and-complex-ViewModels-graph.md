@@ -1,6 +1,6 @@
 We have already discussed how to handle change tracking in [[collections|Handling change tracking in collections]] and in complex [[models|Handling change tracking in complex objects graph]] and we have introduced how to handle change tracking in a [[MVVM based model|Handling change tracking in a simple viewmodel]].
 
-We want to start where we left adding a collection to the Person class and setup the entire editing pipeline for the collection too.
+We want to start where we left adding a collection to the `Person` class and setup the entire editing pipeline for the collection too.
 
 ```csharp
 class Person{
