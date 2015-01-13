@@ -69,6 +69,7 @@
     * [[Atomic operations]];
     * [[Change Tracking Service API]];
     * [[Property Metadata for the Change Tracking Service]];
+    * [[Handling collection sync]]
   * System.Enum metadata and localization;
   * [[Observers: concepts]];
     * [[PropertyObserver]];
