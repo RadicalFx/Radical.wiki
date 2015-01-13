@@ -60,7 +60,7 @@
     * [[POCO messages]];
   * [[Property System]];
   * Entity and EntityCollection;
-  * IBindingListView implementation: EntityView;
+  * IBindingListView implementation: [[EntityView]];
   * [[Change Tracking Service]];
     * [[MementoEntity and MementoEntityCollection]];
     * [[Handling change tracking in a simple model]];
