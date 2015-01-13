@@ -101,3 +101,11 @@ this.GetPropertyMetadata( () => this.Text )
 ```
 
 What's next: dive into the [[Change Tracking Service]] component.
+
+### Frequently Asked Questions
+
+**Q**: Is `AbstractMementoViewModel` required?  
+*A*: No, it is not required, it is handy. A memento entity is required to be a `IMemento` instance, the easiest way to implement a memento entity is to inherit from `MementoEntity`, that since it implements `INotifyPropertyChanged` is it enough to partecipate in the MVVM data binding process. Inheriting from `AbstractMementoViewModel` adds more features such as automatic validation support.
+
+**Q**: Why isn't the `AbstractMementoViewModel` providing me a `ChangeTrackingService` instance?  
+*A*: Because there is no 1:1 match between an edited entity and a tracking service, most of the time a single tracking service will track more than one entity at a time.
