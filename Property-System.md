@@ -6,11 +6,11 @@ WPF has a really nice feature called Dependency Property, from the user perspect
 4. Support for default value generation;
 5. *…and many others strictly related to WPF;*
 
-The [Radical](https://github.com/RadicalFx/radical) assembly where the property system lives is totally non-related to WPF in any way, we have simply decided to bring the power dependency-like properties in order to give some interesting boost to certain part of the Radical framework.
+The [Radical](https://github.com/RadicalFx/radical) assembly where the property system lives is totally non-related to WPF in any way, we have simply decided to bring the power of dependency-like properties in order to give some interesting boost to certain part of the Radical framework.
 
-One really interesting thing of the dependency properties, the WPF ones, is that the values and metadata are stored at the root object level, we inherit that concept in our Entity base abstract class; lots of Radical stuff inherit from the Entity base class so to obtain something really interesting:
+One really interesting thing of the dependency properties, the WPF ones, is that values and metadata are stored at the root object level, we inherited that concept in our `Entity` base abstract class; lots of Radical stuff inherit from the `Entity` base class so to obtain something really interesting:
 
-```c#
+```csharp
 class MyObject : Entity
 {
     public String MyProperty
@@ -21,17 +21,17 @@ class MyObject : Entity
 }
 ```
 
-what we see here is what we call a Radical property (RP), that from the outside is viewed, and behaves, like a standard CLR property but, from the inside, is totally managed by the Entity base class, and in our object we only expose a property.
+what we see here is what we call a Radical property (RP), that from the outside is viewed, and behaves, like a standard CLR property but, from the inside, is totally managed by the `Entity` base class, and in our object we only expose a property.
 
 ##Property change notification
 
-The first thing we get using a Radical property is property change notification, the base Entity class implements INotifyPropertyChanged and automatically fires the event whenever the property really changes; really means that subsequently setting the same value more than once fires the event only the first time.
+The first thing we get using a Radical property is property change notification, the base `Entity` class implements `INotifyPropertyChanged` and automatically fires the event whenever the property really changes; really means that subsequently setting the same value more than once fires the event only the first time.
 
 ##Property Metadata
 
-Since we have everything managed by the base class, thus the base class holds all the properties and property values we can easily  introduce the concept of metadata attached to a property without requiring the inheriting class to do nothing:
+Since we have everything managed by the base class, thus the base class holds all the properties and property values we can easily  introduce the concept of `csharp` attached to a property without requiring the inheriting class to do nothing:
 
-```c#
+```csharp
 class MyObject : Entity
 {
     public MyObject()
@@ -53,7 +53,7 @@ We are retrieving the default property metadata for the given property, using me
 
 The property default value is requested the first time a property get is issued, we will use the property metadata to define the default value for a property because we do not want to trigger a PropertyChanged event for the simple fact of defining a default, initial value:
 
-```c#
+```csharp
 public MyObject()
 {
     var metadata = this.GetPropertyMetadata( () => this.MyProperty );
@@ -64,7 +64,7 @@ public MyObject()
 
 but much more interesting is the possibility to intercept the default value request using a lambda:
 
-```c#
+```csharp
 public MyObject()
 {
     var metadata = this.GetPropertyMetadata( () => this.MyProperty );
@@ -75,7 +75,7 @@ public MyObject()
 
 so to be able to perform some logic when the default value is requested. Both approaches can be used in a fluent manner:
 
-```c#
+```csharp
 public MyObject()
 {
     this.GetPropertyMetadata( () => this.MyProperty )
@@ -93,13 +93,12 @@ public MyObject()
 
 once we have property metadata we can add some interesting features such as cascade change notifications:
 
-```c#
+```csharp
 class MyObject : Entity
 {
     public MyObject()
     {
         this.GetPropertyMetadata( () => this.MyProperty )
-
             .AddCascadeChangeNotifications( () => this.AnotherProperty );
     }
 
@@ -122,7 +121,7 @@ in this sample each time the MyProperty changes the PropertyChanged event is rai
 
 by default all the radical properties notify of their change, if we want to disable change notifications for a specific property we’ll use once again property metadata:
 
-```c#
+```csharp
 public MyObject()
 {
     this.GetPropertyMetadata( () => this.MyProperty )
@@ -136,7 +135,7 @@ at a later time changes can be re-enabled using the EnableChangeNotifications me
 
 In the case we need to detect the change of a property from within the object itself we can use property metadata:
 
-```c#
+```csharp
 public MyObject()
 {
     this.GetPropertyMetadata( () => this.MyProperty )
@@ -149,7 +148,7 @@ public MyObject()
 
 or directly interact with the property definition:
 
-```c#
+```csharp
 public String MyProperty
 {
     get { return this.GetPropertyValue( () => this.MyProperty ); }
