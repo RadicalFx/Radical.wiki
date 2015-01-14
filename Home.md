@@ -58,8 +58,8 @@
 
   * [[The message broker]];
     * [[POCO messages]];
+  * [[Entity and EntityCollection]];
   * [[Property System]];
-  * Entity and EntityCollection;
   * IBindingListView implementation: [[EntityView]];
   * [[Change Tracking Service]];
     * [[MementoEntity and MementoEntityCollection]];
