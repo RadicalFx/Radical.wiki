@@ -1,4 +1,4 @@
-Radical offers a rich set of adorners and also a generic purpose adorner thoughts to put an arbitrary content on top of another element:
+Radical offers a rich set of adorners and also a generic purpose adorner to put an arbitrary content on top of another element:
 
 ```xml
 <Calendar Height="180" 
