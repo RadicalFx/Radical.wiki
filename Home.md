@@ -32,6 +32,7 @@
     * [[Conventions override]];
   * MVVM;
     * [[AbstractViewModel]];
+    * [[View life cycle and view behaviors]];
     * [[Validation and Validation Services: ICanBeVallidated|Validation and Validation Services ICanBeVallidated]];
     * [[The boot process demystified]];
         * [[Application shutdown]];
