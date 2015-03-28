@@ -14,7 +14,7 @@ conventions.IsViewModel = type =>
 };
 ```
 
-We now support for both runtime and bootstrap conventions the following syntax:
+We now support for both [[runtime conventions]] and [[bootstrap conventions]] the following syntax:
 
 ```csharp
 conventions.IsViewModel = type => 
