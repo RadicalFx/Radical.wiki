@@ -44,7 +44,7 @@
     * [[The message broker]];
         * [[Built-in messages]];
         * [[Stand alone message handlers]];
-    * [[Abstract*Memento*ViewModel and the Change Tracking Service]];
+    * [[AbstractMementoViewModel and the Change Tracking Service]];
         * [[Handling change tracking in a simple ViewModel]];
         * [[Handling change tracking in collections and complex ViewModels graph]];
     * [[Focus management]];
@@ -71,7 +71,7 @@
     * [[Property Metadata for the Change Tracking Service]];
     * [[Handling collection sync]]
   * System.Enum metadata and localization;
-  * [[Observers: concepts]];
+  * [[Observers: concepts|observers-concepts]];
     * [[PropertyObserver]];
     * [[MementoObserver]];
     * [[BrokerObserver]];
