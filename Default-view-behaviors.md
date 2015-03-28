@@ -6,4 +6,8 @@ The convention attaches the following behaviors to each resolved view:
 * if the **view is a window** attaches the “**WindowLifecycleNotificationsBehavior**” used to notify to the view model the lifecycle state changes of the view (loaded, shown, activated, closing and closed);
 * “else if” the **view is a FrameworkElement** attaches the “**FrameworkElementLifecycleNotificationsBehavior**” whose role is notify to the view model when the view is loaded;
 
-The easiest way to handle view lifecycle state changes in the view model is to setup a [[callback expectation|Callback expectations]].
+The easiest way to handle view lifecycle state changes in the `ViewModel` is to setup a [[callback expectation|Callback expectations]].
+
+#### Automatic broker unsubscribe
+
+The `WindowLifecycleNotificationsBehavior` whenever the `view` is closed invokes `ViewReleaseHandler` convention that is responsible to determine if the `ViewModel` associated with the closed `View` should be unsubscribed from all the message broker subscriptions, if any, created. 
