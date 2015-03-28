@@ -71,7 +71,7 @@
     * [[Property Metadata for the Change Tracking Service]];
     * [[Handling collection sync]]
   * System.Enum metadata and localization;
-  * [[Observers: concepts|observers-concepts]];
+  * [[Observers: concepts]];
     * [[PropertyObserver]];
     * [[MementoObserver]];
     * [[BrokerObserver]];
