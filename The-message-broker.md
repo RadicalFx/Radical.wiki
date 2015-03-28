@@ -42,9 +42,7 @@ class SampleMessage : IMessage
 }
 ```
 
->*At the time of this writing the broker (except the WinRT implementation) requires the exchanged “messages” implements the IMessage interface to declare who is the sender of the message.*
-
->*We are working to change the API and support both scenario introducing POCO messages.*
+>*[[POCO messages]] are now fully supported.*
 
 Now that we have 2 components, a broker and something that we want to share from one component to the other we can use it in the following manner:
 
