@@ -1,3 +1,7 @@
+Available in `Radical.Windows.Presentation` starting from version `1.10.3`.
+
+--
+
 `Radical` utilizes its own internal [[UI Composition]] engine to add support to splash screen at application startup:
 
 ```csharp
