@@ -1,4 +1,4 @@
-Available in `Radical.Windows.Presentation` starting from version `1.10.3`.
+Available in `Radical.Windows.Presentation` starting from version `1.10.3`, `Democracy` milestone.
 
 --
 
