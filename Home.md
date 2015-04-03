@@ -51,6 +51,7 @@
     * [WinRT] Charms handling;
         * [WinRT] Settings Charm Conventions plugin;
   * [[UI Composition]];
+  * [[Splash screen management]];
 
 ### Radical
 
