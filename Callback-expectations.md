@@ -1,4 +1,4 @@
-A view model that needs to intercept state changes can implement a interface that declares what are the required callback(s), the supported interfaces are:
+A view model that needs to intercept state changes can implement a interface that declares which are the required callback(s), the supported interfaces are:
 
 * IExpectViewLoadedCallback;
 * IExpectViewActivatedCallback;
@@ -8,7 +8,7 @@ A view model that needs to intercept state changes can implement a interface tha
 
 All those interfaces are pretty trivial and does not require any further explanation other then the following sample:
 
-```c#
+```csharp
 class SampleViewModel : IExpectViewLoadedCallback
 {
     void IExpectViewLoadedCallback.OnViewLoaded()
@@ -18,9 +18,9 @@ class SampleViewModel : IExpectViewLoadedCallback
 }
 ```
 
-The only “special” one is the IExpectViewClosingCallback that allows the view model to ask to the view to stop the closing process:
+The only “special” one is the `IExpectViewClosingCallback` that allows the `ViewModel` to ask to the `View` to stop the closing process:
 
-```c#
+```csharp
 class ChildViewModel : AbstractViewModel, IExpectViewClosingCallback
 {
     void IExpectViewClosingCallback.OnViewClosing( CancelEventArgs e )
@@ -31,4 +31,4 @@ class ChildViewModel : AbstractViewModel, IExpectViewClosingCallback
 }
 ```
 
-Those interfaces are designed to let the view model to intercept the state changes of **its own** view not of other view, the default way to intercept state changes of other view is to use the MessageBroker.
+Those interfaces are designed to let the `ViewModel` intercept the state changes of **its own** `View` not of other view, the default way to intercept state changes of other view is to use the `MessageBroker`.
