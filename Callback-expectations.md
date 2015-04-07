@@ -1,21 +1,3 @@
-We have seen that the infrastructure has a way, by default based on behaviors, to notify a ViewModel that its own view state is changing.
-
-**The View is a Window**
-
-If the view is a window we have several state that can be handled/intercepted by the coupled ViewModel:
-
-* Loaded;
-* Activated;
-* Shown;
-* Closing;
-* Closed;
-
-**The View is a FrameworkElement** (e.g. a UserControl)
-
-If the view is a “poor” user control the only state we can intercept is the *Loaded* event.
-
-**How to**
-
 A view model that needs to intercept state changes can implement a interface that declares what are the required callback(s), the supported interfaces are:
 
 * IExpectViewLoadedCallback;
