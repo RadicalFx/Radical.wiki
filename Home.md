@@ -39,7 +39,7 @@
         * [[WinRT peculiarities]];
     * [[The “IViewResolver”|The IViewResolver]]: how to get view instances at runtime;
         * [[Default view behaviors]];
-        * Intercepting view lifecycle events:
+        * Intercepting [[view life cycle events]]:
             * In the view model: [[Callback expectations]];
             * Using broker messages: [[notify messages]];
         * [[Intercepting the view model before it is used]];
