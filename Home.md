@@ -43,6 +43,7 @@
             * In the view model: [[Callback expectations]];
             * Using broker messages: [[notify messages]];
         * [[Intercepting the view model before it is used]];
+        * [[Accessing the view model after the view is closed]];
     * [[The message broker]];
         * [[Built-in messages]];
         * [[Stand alone message handlers]];
