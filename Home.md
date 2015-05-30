@@ -54,6 +54,9 @@
     * [WinRT] Charms handling;
         * [WinRT] Settings Charm Conventions plugin;
   * [[UI Composition]];
+        * [[Region content lifecycle]];
+        * [[The TabControl region]];
+        * [[Create a custom region]];
   * [[Splash screen management]];
 
 ### Radical
