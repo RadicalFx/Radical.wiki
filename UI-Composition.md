@@ -74,7 +74,7 @@ Once a region is defined in the XAML we need to inject some content, we can inje
 
 #### Manual injection
 
-Once e View contains a region each that View is loaded a `ViewLoaded` message is broadcasted to notify that the View has been loaded:
+Once a View contains a region each time the View is loaded a `ViewLoaded` message is broadcasted to notify that the View has been loaded:
 
 ```csharp
 class MyViewLoadedHandler : MessageHandler<ViewLoaded>, INeedSafeSubscription
