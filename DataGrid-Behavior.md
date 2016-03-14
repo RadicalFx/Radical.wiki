@@ -4,6 +4,6 @@ We can use the following syntax:
 
 ```xml
 <DataGrid behaviors:DataGridBehavior.LastColumnFill="True" ... />
-```xml
+```
 
 the attached property is defined in the http://schemas.topics.it/wpf/radical/windows/behaviors xml namespace.
