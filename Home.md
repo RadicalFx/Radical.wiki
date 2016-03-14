@@ -101,6 +101,7 @@
       * Column manager;
       * Column header commanding;&nbsp;&nbsp;
       * Auto size, selected **items** binding, sort and item double click management;
+    * [[DataGrid Behavior]]
     * [[Overlay adorner]];
       * [[Busy status manager]];
     * Text box:
