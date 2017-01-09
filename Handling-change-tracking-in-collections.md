@@ -22,7 +22,7 @@ var __count = list.Count; //3
 The `MementoEntityCollection<T>` being a memento entity will keep track of changes applied to collection structure. Each change will be tracked, starting from `Add` and `Remove` to `Clear`, `Insert`, `InsertAt`, etc...
 
 ```csharp
-var list = new MementoEntityCollection<String>();
+var list = new MementoEntityCollection<Person>();
 memento.Attach( list );
 
 list.Add( new Person() );
