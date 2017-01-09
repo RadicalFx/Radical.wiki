@@ -3,19 +3,39 @@ We briefly introduced [[MementoEntity and MementoEntityCollection]] and seen how
 We can go further and introduce collection change tracking:
 
 ```csharp
-var list = new MementoEntityCollection<String>();memento.Attach( list );list.Add( "a" );list.Add( "b" );list.Add( "c" );var count = list.Count; //3memento.Undo();var _count = list.Count; //2memento.Redo();var __count = list.Count; //3
+var list = new MementoEntityCollection<String>();
+memento.Attach( list );
+
+list.Add( "a" );
+list.Add( "b" );
+list.Add( "c" );
+
+var count = list.Count; //3
+
+memento.Undo();
+var _count = list.Count; //2
+
+memento.Redo();
+var __count = list.Count; //3
 ```
 
 The `MementoEntityCollection<T>` being a memento entity will keep track of changes applied to collection structure. Each change will be tracked, starting from `Add` and `Remove` to `Clear`, `Insert`, `InsertAt`, etc...
 
 ```csharp
-var list = new MementoEntityCollection<String>();memento.Attach( list );list.Add( new Person() );
+var list = new MementoEntityCollection<String>();
+memento.Attach( list );
+
+list.Add( new Person() );
 ```
 
 Adding a `MementoEntity`, such as `Person`, will automatically trigger the memento that will start tracking the `Person` instance:
 
 ```csharp
-var list = new MementoEntityCollection<String>();memento.Attach( list );var person = new Person();list.Add( person );
+var list = new MementoEntityCollection<Person>();
+memento.Attach( list );
+
+var person = new Person();
+list.Add( person );
 
 person.FirstName = "name";
 
