@@ -20,6 +20,8 @@ public interface IConventionsHandler
    Func<DependencyObject, Object, Boolean> ShouldNotifyViewModelLoaded { get; set; }
    Func<DependencyObject, Boolean> ShouldNotifyViewLoaded { get; set; }
    Action<DependencyObject, Object> SetViewDataContext { get; set; }
+   Func<DependencyObject, Object, bool> ShouldExposeViewModelAsStaticResource { get; set; }
+   Action<DependencyObject, Object> ExposeViewModelAsStaticResource { get; set; }
    Func<DependencyObject, ViewDataContextSearchBehavior, Object> GetViewDataContext { get; set; }
    Action<DependencyObject, Object> AttachViewToViewModel { get; set; }
    Func<Object, DependencyObject> GetViewOfViewModel { get; set; }
@@ -50,6 +52,8 @@ The convention accomplish two needs:
 
     1. A view model can implement the IExpectViewClosingCallback and the IExpectViewClosedCallback (and other *Callback(s)) in order to intercept the fact that the hosting Window is closing or has been closed and since we support UI Composition features a view model can be a view model attached to a UserControl that is runtime “inserted” into the visual tree of an existing Window;
     2. The UI Composition region service, in order to satisfy the above requirement, each time setups a new region need to find the hosting window in order to attach the closing and closed events;
+
+* ViewModels as resources: there are scenarios in which it's handy to have the current `View` `ViewModel` available in the `View` resources. **ShouldExposeViewModelAsStaticResource** and **ExposeViewModelAsStaticResource** control if a `ViewModel` is exposed as a resource (`false` by default) and how it is exposed. The default behavior, when this feature is active, is to register the `ViewModel` in the resources using its `Type` name as the resource key.
 
 * **ViewHasDataContext**, **SetViewDataContext** and **GetViewDataContext**: The ViewHasDataContext convention simply checks if the given view DataContext property is not null, this convention accepts a DependencyObject because in WPF the DataContext property is not defined on a single root object but is defined on FrameworkElement and on FrameworkContentElement.  
 SetViewDataContext and GetViewDataContext respectively sets and gets the DataContext of the given view.
