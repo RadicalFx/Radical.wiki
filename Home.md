@@ -82,7 +82,7 @@
     * [[PropertyObserver]];
     * [[MementoObserver]];
     * [[BrokerObserver]];
-    * [[EntityViewListChangedObserver]];
+    * EntityViewListChangedObserver;
   * [[Customer Improvement Program]];
 
 ### Radical Windows
