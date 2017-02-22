@@ -1,3 +1,6 @@
+**All documentation content is now available at [https://docs.radicalframework.com/](https://docs.radicalframework.com/) **
+
+
 ### Introduction
 
 * [[Building the source code]];
